@@ -83,7 +83,7 @@ async def lifespan(app: FastAPI):
     # 1. putuskan webhooknya
     # 2. hentikan mesinnya
     # 3. matikan service nya
-    await app_bot.bot.delete_webhook()
+    # await app_bot.bot.delete_webhook()
     await app_bot.stop()
     await app_bot.shutdown()
 

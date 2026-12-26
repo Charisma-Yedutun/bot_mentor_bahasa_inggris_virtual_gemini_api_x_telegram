@@ -179,7 +179,7 @@ def _raw_audio_to_bytes(
     # (1) siapkan bytes IO nya untuk audio:
     audio_bytes = io.BytesIO()
     # with wave.open(str(audio_output_path), "wb") as wf: # -> logic lama
-    with wave.open(str(audio_bytes), "wb") as wf:  # sekarang menggunakan audio_bytes
+    with wave.open(audio_bytes, "wb") as wf:  # sekarang menggunakan audio_bytes
         wf.setnchannels(channels)
         wf.setsampwidth(sample_width)
         wf.setframerate(rate)
@@ -217,7 +217,7 @@ def listening_exercise(text: str):
     result_upload = supabase_client.storage.from_("artifacts").upload(
         path=file_name,  # nama file nya
         file=audio_wave_bytes,  # file yang ingin diupload (berikan dalam bentu bytes)
-        file_option={
+        file_options={
             "content-type": "audio/wav"
         },  # untuk mengetahui jenis file apa yang diupload ke bucket
     )
@@ -291,7 +291,7 @@ def evaluate_writing(text: str):
     response = gemini_client.models.generate_content(
         model=model,
         contents=prompt,
-        system_instruction=types.GenerateContentConfig(system_instruction=system_instruction),
+        config=types.GenerateContentConfig(system_instruction=system_instruction),
     )
 
     return response.text
@@ -321,7 +321,7 @@ def evaluate_speaking(voice_file_path: str):
         contents=[voice_file, prompt],  # mengirimkan konten file dan prompt
         config=types.GenerateContentConfig(
             system_instruction=system_instruction,
-            response_json_schema=EvaluateSpeakingSchema.model_json_schema,
+            response_json_schema=EvaluateSpeakingSchema.model_json_schema(),
             temperature=0.3,
         ),
     )
@@ -373,7 +373,7 @@ def generate_report(
     result_upload = supabase_client.storage.from_("artifacts").upload(
         path=report_file_path,
         file=pdf_file_bytes,
-        file_options=[{"content-type": "application/json"}],
+        file_options={"content-type": "application/json"},
     )
 
     logger.success(f"berhasil membuat laporan: {result_upload.path}")

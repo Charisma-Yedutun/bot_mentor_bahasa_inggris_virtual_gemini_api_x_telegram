@@ -10,4 +10,4 @@ Gunakan Bot Father dari telegram untuk memberikan nilai TELEGRAM_BOT_TOKEN pada 
 
 ## PERMISSION
 
-Pada lingkungan Deployment, Gemini API Key menggunakan Key Free Tier, sehingga jika Anda ingin mencoba menggunakan layanan ini, maka Anda dapat mengirim email ke: yedutunsarumaha@gmail.com untuk memperoleh izin akses bot telegramnya. NOTE: sertakan alasan yang jelas sebagai pertimbangan izin dari developer.
+Jika Anda ingin mencoba menggunakan layanan ini, maka Anda dapat mengirim email ke: yedutunsarumaha@gmail.com untuk memperoleh izin akses bot telegramnya. NOTE: sertakan alasan yang jelas sebagai pertimbangan izin dari developer.

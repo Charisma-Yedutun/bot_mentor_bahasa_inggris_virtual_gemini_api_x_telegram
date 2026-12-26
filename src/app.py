@@ -322,5 +322,5 @@ async def error_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     # lakukan pengecekan jika terdapat percakapan yang sedang berlangsung:
     if update.effective_message:
         await update.effective_message.reply_text(
-            f"Terjadi error: {context.error}!\n Silahkan hubungi pengembang!"
+            to_telegram_markdown(f"Terjadi error: {context.error}!\n Silahkan hubungi pengembang!")
         )
