@@ -17,4 +17,5 @@ penjelasan-struktur.txt
 temp/
 src/temp/
 *.ogg
+set-webhook.sh
 

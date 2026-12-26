@@ -133,7 +133,7 @@ async def webhook(request: Request):
         # konversi data dari server telegram ke dalam format python-telegram-bot/telegram service.
         # yang dalam arti lain, menghubungkan request yang diterima dari server telegram ke
         # telegram service yang sedang berjalan:
-        telegram_bot_data = Update.de_json(request, app_bot.bot)
+        telegram_bot_data = Update.de_json(req_body, app_bot.bot)
 
         # setelah di konversi/dihubungkan, maka perubahannya diproses:
         await app_bot.process_update(telegram_bot_data)

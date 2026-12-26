@@ -7,3 +7,7 @@ _NOTE: Sangat disarankan untuk menggunakan API Key Gemini yang berbayar agar mem
 ## TELEGRAM - BOT FATHER
 
 Gunakan Bot Father dari telegram untuk memberikan nilai TELEGRAM_BOT_TOKEN pada file '.env'. Mungkin video ini bisa membantu: https://www.youtube.com/watch?v=blUJ6f3H4Dw
+
+## PERMISSION
+
+Pada lingkungan Deployment, Gemini API Key menggunakan Key Free Tier, sehingga jika Anda ingin mencoba menggunakan layanan ini, maka Anda dapat mengirim email ke: yedutunsarumaha@gmail.com untuk memperoleh izin akses bot telegramnya. NOTE: sertakan alasan yang jelas sebagai pertimbangan izin dari developer.
