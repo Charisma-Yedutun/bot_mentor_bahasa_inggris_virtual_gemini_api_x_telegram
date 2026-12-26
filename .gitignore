@@ -14,4 +14,7 @@ wheels/
 output/
 dokumentasi/
 penjelasan-struktur.txt
+temp/
+src/temp/
+*.ogg
 

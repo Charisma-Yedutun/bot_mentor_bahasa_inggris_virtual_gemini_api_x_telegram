@@ -22,7 +22,7 @@ TEMP = SRC_DIR / "temp"  # digunakan untuk penyimpanan sementara file voice note
 # path saat ini.
 
 # Berdasarkan struktur proyek, hasil Path(__file__).resolve() adalah
-# D:\Berkas\Belajar Python\mentor_bahasa_inggris_virtual\src\core\env.py.
+# D:\******\******* ******\mentor_bahasa_inggris_virtual\src\core\env.py.
 # Penggunaan '.parent.parent' (2 kali .parent) hasilnya mengarah ke folder src
 
 
